@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# EDIT-DOMAIN: replace with your real website address
+Sitemap: https://www.YOUR-DOMAIN.com/sitemap.xml
